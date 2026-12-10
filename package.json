@@ -104,6 +104,7 @@
     "@vitest/coverage-v8": "~1.2.2",
     "clean-package": "^2.2.0",
     "commitlint": "^19.8.1",
+    "conventional-changelog-gitmoji-config": "^1.5.2",
     "dpdm": "^3.14.0",
     "es-toolkit": "^1.43.0",
     "eslint": "^10.12.0",
