@@ -10,7 +10,7 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es6",
-    "types": ["vitest/globals"],
+    "types": ["node", "vitest/globals"],
     "paths": {
       "@/*": ["./src/*"],
       "@lobehub/fluent-emoji": ["./src"],
