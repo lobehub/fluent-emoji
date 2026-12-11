@@ -14,10 +14,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lobehub/fluent-emoji.git"
+    "url": "https://github.com/lobehub/fluent-emoji.git"
   },
   "license": "MIT",
-  "author": "LobeHub <ilobe@email.com>",
+  "author": "LobeHub <i@lobehub.com>",
   "sideEffects": false,
   "exports": {
     ".": {
