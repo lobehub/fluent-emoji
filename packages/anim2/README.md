@@ -33,7 +33,7 @@ https://unpkg.com/@lobehub/fluent-emoji-anim-2@latest/assets/1f600.webp
 
 #### 📝 License
 
-Copyright © 2026 [LobeHub][profile-link]. <br />
+Copyright © 2027 [LobeHub][profile-link]. <br />
 This project is [MIT][license-link] licensed.
 
 [docs-link]: https://fluent-emoji.lobehub.com
