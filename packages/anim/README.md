@@ -18,7 +18,7 @@ The split must stay in sync with `emojiAnimPkg` in [`src/getFluentEmojiCDN/utils
 
 #### 📝 License
 
-Copyright © 2026 [LobeHub][profile-link]. <br />
+Copyright © 2027 [LobeHub][profile-link]. <br />
 This project is [MIT][license-link] licensed.
 
 [docs-link]: https://fluent-emoji.lobehub.com
